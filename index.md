@@ -5,7 +5,7 @@ layout: about
 # About Me
 I'm a PhD candidate in Tsinghua University, advised by [Jianyong Wang](http://dbgroup.cs.tsinghua.edu.cn/wangjy/). Meanwhile, I am a Pre-Career Scholar in Shanghai Innovation Institute. I have been working as a research intern in Microsoft Research Asia since Jul 2023, mentored by [Li Dong](http://dong.li/).
 
-I study efficient architectures for large language models, with a focus on compute multipliers and the co-design of models and infrastructure for training and inference.
+I study training and inference efficiency for large language models, with a focus on compute multipliers and the joint optimization of models and infrastructure. Beyond developing efficient architectures, I investigate how data, model design, and system execution can be tightly integrated to accelerate large-scale training and improve inference throughput.
 
 At the frontier of language and multimodal generation, I explore the holistic co-design of data, architectures, and optimization. In particular, I study how generative systems organize distinct capabilities and how generalization bridges pre-training and post-training, with a focus on autoregressive video generation and embodied AI.
 
@@ -26,6 +26,7 @@ Links: \[[GitHub](https://github.com/sunyt32)\] \[[Google Scholar](https://schol
 
 ## Conference
 * [**On-Policy Forcing: Autoregressive Video Generation without Bidirectional Distillation**](https://openreview.net/forum?id=AlPtNEYCnw)  
+  Xinkai Wang, Jianyong Wang, **Yutao Sun**.  
   International Conference on Learning Representations (ICLR), 2027.
 * [**Universal YOCO for Efficient Depth Scaling**](https://arxiv.org/pdf/2604.01220.pdf)  
   **Yutao Sun**\*, Li Dong\*, Tianzhu Ye, Shaohan Huang, Jianyong Wang, Furu Wei.  
@@ -59,7 +60,7 @@ Links: \[[GitHub](https://github.com/sunyt32)\] \[[Google Scholar](https://schol
   \[[pdf](https://arxiv.org/pdf/2507.19595)\]
 
 # Education
-* Ph.D., Tsinghua University (2023/08 ~ )
+* Ph.D., Tsinghua University (2023/08 ~ 2027/07(Expected))
 * Undergrauate, Tsinghua University (2018/08 ~ 2023/07)
   * Computer Science and Technology (2020/08 ~ 2023/07)
   * Mathematics and Physics (2018/08 ~ 2020/07)
@@ -67,7 +68,7 @@ Links: \[[GitHub](https://github.com/sunyt32)\] \[[Google Scholar](https://schol
   * Participated in Physics Olympics and achieved nothing
 
 # Honors & Awards
-* (11/2026) Tang Zesheng Scholarship (唐泽圣奖学金)
+* (11/2026) Tang Zesheng Scholarship, Tsinghua University
 * (11/2025) 84 Sholarship, Tsinghua University 
 * (09/2025) BYD Sholarship, Tsinghua University 
 * (06/2023) Outstanding Graduate & Thesis, Tsinghua University 
